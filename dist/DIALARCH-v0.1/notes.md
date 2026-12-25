@@ -1,0 +1,39 @@
+
+> Three taps of the space bar, six worlds, one very small gold spot
+
+The game
+- One key: SPACE stops the sights left and right, then up and down, then
+  lets go of the bow. Power has to be in the green; hold too long and your
+  arms shake.
+- The firing line: up to eight archers on a turntable that turns to the
+  next one after every arrow. Everybody watches every shot. Join any time.
+- Solo games against the ghost of the best score, arrow by arrow.
+- A daily challenge: the same ranges and wind for everybody, one try.
+- Six ranges: Castle Yard, Pirate Deck (the ship rolls), Frozen Lake
+  (arrows bounce off the ice), Clock Tower (shoot past the pendulum),
+  Dragon Flyby (the target is on the dragon) and Deep Space (planets bend
+  your arrow).
+
+Points
+- Rings are worth 1 to 10, the gold middle 25. Good shots in a row count
+  double, triple, up to five times.
+- Split an arrow that is already in the target: 250 points, and the whole
+  BBS is told, except people who are busy or have pages off.
+- High scores for today, this week, all time and the daily challenge, plus
+  the best at every range. Three initials, as in an arcade.
+
+Look and sound
+- The camera flies into each range, rides behind your arrow and zooms in
+  on the hit. Twelve kinds of transitions between screens.
+- Nine tunes, one for each range, and 23 sound effects in stereo, for
+  DialComm and SyncTERM; ANSI music for others.
+- 16 colors everywhere, 256 for terminals that have them.
+
+Fair play
+- Line delay is measured before every turn and made up for, so a caller
+  far away hits what he sees.
+- An archer who falls asleep doesn't hold up the line.
+- A hangup keeps the score so far.
+
+For the sysop
+- 48 settings on three setup screens inside the game. All work at once.

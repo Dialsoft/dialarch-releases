@@ -1,0 +1,95 @@
+DIALARCH  Split the Arrow for The Major BBS v10           Install Guide  v0.1
+==============================================================================
+
+A multiplayer archery game in ANSI.  Three taps of the space bar, six worlds,
+one very small gold spot.
+By Marc (Dialsoft) and Claude (Anthropic AI).
+
+WHAT YOU NEED
+- The Major BBS v10 (default folder C:\BBSV10).
+- Nothing else.  DIALARCH installs no runtimes and no registry entries.
+- Callers need ANSI turned on (any ANSI-BBS terminal; RIP terminals too).
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALARCH-v0.1-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.  The installer will
+   not continue while the BBS is running.
+4. Add the game to a menu (see below) and start the BBS.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Unzip DIALARCH-v0.1.zip into C:\BBSV10, keeping folders.
+3. Add the game to a menu (see below) and start the BBS.
+
+ADD IT TO A MENU
+The BBS only loads a module while a Menu Tree page uses it.  Add a module
+page for "Split the Arrow" (for example under your games menu).  The audit
+trail shows DIALARCH LOADED at startup.
+
+WHAT GETS INSTALLED
+In C:\BBSV10 (the BBS only looks for modules here):
+    DIALARCH.DLL   the game
+    DIALARCH.MDF   module definition
+    DIALARCH.MSG   options and text (the BBS builds DIALARCH.MCV from it)
+In C:\BBSV10\DIALARCH:
+    DIALARCH.TXT   this guide        DIALARCH.RLN  release notes
+    DIALARCH-Uninstall.exe           uninstaller (installer version only)
+Created by the game (in C:\BBSV10\DIALARCH):
+    DIALARCH.DAT   players           DIALARCH.SCO  high scores
+    DIALARCH.CFG   settings          DIALARCH.LOG  visits, only if turned on
+
+FIRST LOOK
+Press any key to skip the opening.  S starts a solo game.  When it is your
+turn, SPACE stops the line that swings left and right, SPACE stops the one
+that swings up and down, and SPACE lets go when the power is in the green.
+ENTER on the title screen joins the firing line with everybody else, and D
+is the daily challenge.  Press ? for help at any time.
+
+MUSIC AND SOUND
+The game asks each terminal what it can play and sends nothing until it
+answers.  DialComm and current versions of SyncTERM play everything; older
+SyncTERMs play the melody as ANSI music.  Other terminals that play ANSI
+music don't answer the question: press V, then 4 to choose a player and 5 to
+hear a test.  If letters appear on the screen, choose another player.
+
+FAR AWAY CALLERS
+Before each turn the game measures how long the caller's line takes, and
+dates his key presses back by it.  V shows the delay it found.
+
+SYSOP SETTINGS
+On the title screen, holders of the CFGKEY key (default SYSOP) have:
+    1  Shooting: arrows, speeds, wind, target size, points, streaks, timing
+    2  Players: archers per line, daily tries, cheering, limits, whether
+       the whole BBS is told about a split arrow
+    3  Look, sound and access: title, key to play, colors, effects, volume
+    0  Clear the high scores
+Changes are kept in DIALARCH\DIALARCH.CFG and work at once; nobody has to
+leave the game.  The same settings, with an explanation of each, are in
+DIALARCH.MSG (CNF, "DIALARCH Split the Arrow" pages).  Set "Let the setup
+screens override these?" to NO to use only the CNF values.
+
+IF SOMETHING IS WRONG
+- DIALARCH OLD DIALARCH.MSG in the audit trail: a DIALARCH.MSG from another
+  version is in the BBS folder.  Install the one from this release.
+- DIALARCH SCORES DAMAGED: the high score file could not be read.  It was
+  renamed DIALARCH.SCO.BAD and new tables began.
+- A caller sees broken colors: V, then 1, for 16 colors.
+- A caller has a slow line: V, then 2, for fewer effects.
+- Letters or numbers appear with the music: N turns sound off; V, then 4,
+  chooses another player.
+
+UNINSTALL
+Run C:\BBSV10\DIALARCH\DIALARCH-Uninstall.exe with the BBS shut down, or
+delete the files listed above.  Remove the menu page.
+
+SOURCES
+The Major BBS v10 module SDK and Developer's Guide; MBBSEmu (MSG numbering);
+SyncTERM's CTerm manual (sound); ECMA-48 (ANSI), xterm's 256 colors, code page
+437; Marsaglia's xorshift; Bayer's dithering; CRC-32 from RFC 1952.
+
+CREDITS
+Split the Arrow (DIALARCH) by Marc (Dialsoft) - idea, design and testing -
+and Claude (Anthropic AI) - code, art, music, builds and tests.
