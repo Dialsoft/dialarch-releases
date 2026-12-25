@@ -1,4 +1,4 @@
-DIALARCH  Split the Arrow for The Major BBS v10           Install Guide  v0.1
+DIALARCH  Split the Arrow for The Major BBS v10           Install Guide v0.1.1
 ==============================================================================
 
 A multiplayer archery game in ANSI.  Three taps of the space bar, six worlds,
@@ -7,12 +7,12 @@ By Marc (Dialsoft) and Claude (Anthropic AI).
 
 WHAT YOU NEED
 - The Major BBS v10 (default folder C:\BBSV10).
-- Nothing else.  DIALARCH installs no runtimes and no registry entries.
+- Nothing else.  No runtimes; one entry in Settings > Apps.
 - Callers need ANSI turned on (any ANSI-BBS terminal; RIP terminals too).
 
 OPTION A: INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Double-click DIALARCH-v0.1-Setup.exe.
+2. Double-click DIALARCH-v0.1.1-Setup.exe.
    Windows may say "Windows protected your PC" because the file is new
    and unsigned: click "More info", then "Run anyway".
 3. Check the folder (C:\BBSV10) and click Install.  The installer will
@@ -21,7 +21,7 @@ OPTION A: INSTALLER (easiest)
 
 OPTION B: ZIP
 1. Shut the BBS down completely.
-2. Unzip DIALARCH-v0.1.zip into C:\BBSV10, keeping folders.
+2. Unzip DIALARCH-v0.1.1.zip into C:\BBSV10, keeping folders.
 3. Add the game to a menu (see below) and start the BBS.
 
 ADD IT TO A MENU
@@ -36,7 +36,8 @@ In C:\BBSV10 (the BBS only looks for modules here):
     DIALARCH.MSG   options and text (the BBS builds DIALARCH.MCV from it)
 In C:\BBSV10\DIALARCH:
     DIALARCH.TXT   this guide        DIALARCH.RLN  release notes
-    DIALARCH-Uninstall.exe           uninstaller (installer version only)
+    DIALMRG.EXE   carries your edits of DIALARCH.MSG over on an update
+    DIALUNIN.EXE  uninstaller, DIALINST.LOG what Setup did (installer only)
 Created by the game (in C:\BBSV10\DIALARCH):
     DIALARCH.DAT   players           DIALARCH.SCO  high scores
     DIALARCH.CFG   settings          DIALARCH.LOG  visits, only if turned on
@@ -82,7 +83,7 @@ IF SOMETHING IS WRONG
   chooses another player.
 
 UNINSTALL
-Run C:\BBSV10\DIALARCH\DIALARCH-Uninstall.exe with the BBS shut down, or
+Settings > Apps > DIALARCH > Uninstall, with the BBS shut down, or
 delete the files listed above.  Remove the menu page.
 
 SOURCES
