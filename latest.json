@@ -1,14 +1,14 @@
 {
   "name": "DIALARCH",
   "description": "Split the Arrow: a multiplayer archery game in ANSI for The Major BBS v10",
-  "version": "0.1",
-  "tag": "DIALARCH-v0.1",
+  "version": "0.1.1",
+  "tag": "DIALARCH-v0.1.1",
   "published": "2026-12-25",
-  "setup": "https://github.com/Dialsoft/dialarch-releases/releases/download/DIALARCH-v0.1/DIALARCH-v0.1-Setup.exe",
-  "setup_size": 255462,
-  "zip": "https://github.com/Dialsoft/dialarch-releases/releases/download/DIALARCH-v0.1/DIALARCH-v0.1.zip",
-  "zip_size": 105316,
-  "release": "https://github.com/Dialsoft/dialarch-releases/releases/tag/DIALARCH-v0.1",
+  "setup": "https://github.com/Dialsoft/dialarch-releases/releases/download/DIALARCH-v0.1.1/DIALARCH-v0.1.1-Setup.exe",
+  "setup_size": 394590,
+  "zip": "https://github.com/Dialsoft/dialarch-releases/releases/download/DIALARCH-v0.1.1/DIALARCH-v0.1.1.zip",
+  "zip_size": 130666,
+  "release": "https://github.com/Dialsoft/dialarch-releases/releases/tag/DIALARCH-v0.1.1",
   "notes": "https://raw.githubusercontent.com/Dialsoft/dialarch-releases/main/RELEASE_NOTES.md",
   "install": "https://raw.githubusercontent.com/Dialsoft/dialarch-releases/main/INSTALL.TXT"
 }
